@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eclipse feat. 12 Plato — Phase 2 Marketing Plan</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --teal:#04818A;
+  --amber:#ECA800;
+  --blue:#006CB5;
+  --red:#DD0008;
+  --beige:#F5EFE6;
+  --dark:#2C2C2C;
+  --navy:#1A2744;
+  --muted:#8899AA;
+  --card:#FFFFFF;
+  --green:#16A34A;
+  --purple:#7030A0;
+}
+html{font-size:24px;}
+body{font-family:'Poppins',sans-serif;background:var(--beige);color:var(--dark);}
+
+/* ── HEADER ── */
+.hdr{position:relative;background:#FBF3D9;border-bottom:6px solid var(--blue);padding:64px 24px 52px;overflow:hidden;text-align:center;}
+.sh{position:absolute;opacity:.75;border-radius:50%;}
+.c1{width:90px;height:90px;background:var(--blue);top:8px;left:4%;}
+.c2{width:70px;height:70px;background:var(--teal);top:12px;right:7%;}
+.c3{width:110px;height:110px;background:var(--amber);top:4px;left:14%;}
+.c4{width:75px;height:75px;background:var(--blue);top:28%;right:4%;}
+.c5{width:100px;height:100px;background:var(--red);bottom:8px;left:9%;}
+.t1{position:absolute;width:0;height:0;border-left:42px solid transparent;border-right:42px solid transparent;border-bottom:74px solid var(--amber);top:18px;left:24%;opacity:.75;}
+.t2{position:absolute;width:0;height:0;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:62px solid var(--blue);bottom:18px;right:24%;transform:rotate(180deg);opacity:.75;}
+.sq{position:absolute;width:75px;height:75px;background:var(--teal);top:26px;left:38%;transform:rotate(15deg);opacity:.75;}
+.rc{position:absolute;width:100px;height:54px;background:var(--red);top:42px;right:29%;transform:rotate(-14deg);opacity:.75;}
+.hdr-inner{position:relative;z-index:10;}
+.eyebrow{font-family:'Montserrat',sans-serif;font-weight:700;font-size:.55rem;letter-spacing:5px;text-transform:uppercase;color:var(--blue);background:rgba(255,255,255,.65);display:inline-block;padding:4px 18px;border-radius:20px;margin-bottom:12px;}
+.hdr-inner h1{font-family:'Montserrat',sans-serif;font-weight:900;font-size:2.5rem;letter-spacing:3px;color:var(--dark);line-height:1.1;}
+.hdr-inner h1 span{color:var(--blue);}
+.hdr-feat{font-family:'Montserrat',sans-serif;font-weight:700;font-size:.8rem;color:var(--blue);margin-top:6px;}
+
+/* ── LAYOUT ── */
+.wrap{max-width:1200px;margin:0 auto;padding:40px 24px 80px;}
+.sec-hdr{background:#000;color:#fff;font-family:'Montserrat',sans-serif;font-weight:900;font-size:.7rem;letter-spacing:5px;text-transform:uppercase;padding:10px 22px;border-radius:6px;display:inline-block;}
+.sec-badge{display:inline-block;margin-left:10px;background:var(--amber);color:var(--dark);font-family:'Montserrat',sans-serif;font-weight:800;font-size:.5rem;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:4px;vertical-align:middle;}
+.sec-header-row{margin:48px 0 22px;display:flex;align-items:center;flex-wrap:wrap;gap:8px;}
+.divider{height:2px;background:linear-gradient(90deg,transparent,var(--amber),transparent);margin:48px 0 0;}
+
+.status-badge{display:inline-block;font-size:.48rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:20px;}
+.ready{background:#D1FAE5;color:#065F46;}
+.wip{background:#FEF3C7;color:#92400E;}
+.planned{background:#EDE9FE;color:#5B21B6;}
+.tbc{background:#F3F4F6;color:#6B7280;}
+
+/* ══════════════════════
+   OVERVIEW SECTION
+══════════════════════ */
+.overview-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px;}
+.ov-mini{background:var(--card);border-radius:10px;padding:16px 18px;box-shadow:0 2px 8px rgba(0,0,0,.07);border-top:4px solid;cursor:pointer;transition:transform .15s,box-shadow .15s;}
+.ov-mini:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12);}
+.ov-mini-num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.4rem;line-height:1;margin-bottom:4px;}
+.ov-mini-title{font-family:'Montserrat',sans-serif;font-weight:800;font-size:.58rem;color:var(--dark);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;}
+.ov-mini-status{display:flex;align-items:center;gap:6px;margin-top:8px;}
+.ov-mini-deadline{font-size:.52rem;color:#888;}
+
+.overview-sections{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px;}
+.ov-section-pill{background:var(--navy);border-radius:8px;padding:12px 16px;text-align:center;}
+.ov-section-letter{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1rem;color:var(--amber);}
+.ov-section-name{font-size:.52rem;color:rgba(255,255,255,.75);margin-top:3px;line-height:1.4;}
+
+/* ══════════════════════
+   DETAIL CARDS (Assets)
+══════════════════════ */
+.detail-section{margin-top:32px;}
+.detail-card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.09);margin-bottom:24px;}
+.dc-header{padding:18px 24px;display:flex;align-items:center;gap:14px;}
+.dc-num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.4rem;color:#fff;min-width:48px;}
+.dc-header-text{flex:1;}
+.dc-title{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.8rem;color:#fff;margin-bottom:3px;}
+.dc-sub{font-size:.52rem;color:rgba(255,255,255,.7);}
+.dc-body{padding:20px 24px;}
+.dc-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;}
+.dc-layout-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:start;}
+.dc-layout-single{max-width:100%;}
+.dc-text{font-size:.65rem;color:#444;line-height:1.8;margin-bottom:12px;}
+.dc-text strong{font-weight:600;background:#FDE68A;padding:1px 5px;border-radius:3px;color:var(--navy);}
+
+.img-box{border-radius:8px;overflow:hidden;background:#F5F5F5;text-align:center;}
+.img-box img{width:100%;height:auto;display:block;object-fit:contain;}
+.img-caption{font-size:.48rem;color:#999;padding:6px 10px;text-align:center;font-style:italic;}
+
+.placement-box{background:#F0F9FF;border-left:3px solid var(--blue);border-radius:6px;padding:10px 14px;margin-top:10px;}
+.p-label{font-size:.5rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:6px;}
+.p-item{font-size:.6rem;color:#444;line-height:1.7;padding:2px 0;}
+.p-item::before{content:"📍 ";}
+
+.tip-box{background:#FEF9C3;border-left:3px solid var(--amber);border-radius:6px;padding:10px 14px;margin-top:10px;}
+.tip-lbl{font-size:.48rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#92400E;margin-bottom:4px;}
+.tip-text{font-size:.6rem;color:#78350F;line-height:1.6;}
+
+/* ══════════════════════
+   ACTIVATION CARDS
+══════════════════════ */
+.act-card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.09);margin-bottom:20px;}
+.act-hdr{padding:18px 24px;display:flex;align-items:flex-start;gap:14px;}
+.act-icon{font-size:1.8rem;flex-shrink:0;}
+.act-title{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.8rem;color:#fff;margin-bottom:3px;}
+.act-sub{font-size:.52rem;color:rgba(255,255,255,.75);}
+.act-body{padding:20px 24px;}
+.act-detail{font-size:.65rem;color:#444;line-height:1.8;margin-bottom:14px;}
+.act-detail strong{font-weight:600;background:#FDE68A;padding:1px 5px;border-radius:3px;color:var(--navy);}
+.act-specs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px;}
+.spec-box{background:#F5F7FA;border-radius:8px;padding:12px 14px;text-align:center;}
+.spec-val{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.8rem;color:var(--navy);}
+.spec-lbl{font-size:.48rem;color:#777;margin-top:3px;}
+
+.set-visual{background:#1A1A1A;border-radius:10px;padding:20px 24px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-bottom:14px;}
+.set-price{font-family:'Montserrat',sans-serif;font-weight:900;font-size:2rem;color:var(--amber);white-space:nowrap;}
+.set-price span{font-size:.6rem;color:rgba(255,255,255,.5);display:block;font-weight:400;}
+.set-item-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.set-dot{width:8px;height:8px;border-radius:50%;background:var(--amber);flex-shrink:0;}
+.set-item-text{font-size:.62rem;color:#fff;line-height:1.5;}
+.set-tagline{font-family:'Montserrat',sans-serif;font-weight:700;font-size:.52rem;color:var(--amber);letter-spacing:3px;text-transform:uppercase;margin-top:10px;}
+
+.promo-box{background:linear-gradient(135deg,var(--navy) 0%,#2C3E6B 100%);border-radius:10px;padding:18px 22px;margin-top:14px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;}
+.promo-icon{font-size:2rem;}
+.promo-title{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.75rem;color:var(--amber);margin-bottom:4px;}
+.promo-detail{font-size:.62rem;color:rgba(255,255,255,.85);line-height:1.7;}
+.promo-detail strong{background:none;color:var(--amber);font-weight:700;}
+
+/* ══════════════════════
+   GANTT CHART
+══════════════════════ */
+.gantt-wrap{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.09);}
+.gantt-header{background:var(--navy);padding:16px 24px;display:flex;justify-content:space-between;align-items:center;}
+.gantt-title{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.65rem;color:#fff;letter-spacing:3px;text-transform:uppercase;}
+.gantt-range{font-family:'Montserrat',sans-serif;font-weight:800;font-size:.52rem;color:var(--amber);}
+
+/* Week columns header */
+.gantt-cols{display:grid;grid-template-columns:220px repeat(9,1fr);border-bottom:2px solid #E5E7EB;}
+.gantt-col-label{font-size:.45rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);padding:10px 6px;text-align:center;border-right:1px solid #F0F0F0;}
+.gantt-col-label:first-child{text-align:left;padding-left:16px;}
+
+/* Day columns: 6,7,8,9,10,11-19 */
+.gantt-row{display:grid;grid-template-columns:220px repeat(9,1fr);border-bottom:1px solid #F5F5F5;align-items:center;min-height:52px;}
+.gantt-row:last-child{border-bottom:none;}
+.gantt-row.parallel{background:#FFFBEB;}
+.gantt-row.event{background:#F0FDF4;}
+.gantt-row.target{background:#EFF6FF;}
+
+.gantt-item{padding:10px 16px;}
+.gantt-item-num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.55rem;color:var(--muted);}
+.gantt-item-name{font-size:.6rem;font-weight:600;color:var(--dark);line-height:1.4;}
+.gantt-item-name small{font-size:.5rem;color:#888;font-weight:400;display:block;}
+
+.gantt-cell{padding:6px 4px;text-align:center;border-right:1px solid #F0F0F0;position:relative;}
+
+.gantt-bar{height:22px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.42rem;font-weight:700;color:#fff;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;overflow:hidden;}
+.gantt-deadline{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.6rem;margin:0 auto;}
+
+/* ══════════════════════
+   SALES SCRIPT
+══════════════════════ */
+.script-intro{background:var(--navy);color:#fff;border-radius:10px;padding:18px 24px;margin-bottom:20px;border-left:5px solid var(--amber);}
+.script-intro p{font-size:.65rem;color:rgba(255,255,255,.85);line-height:1.8;}
+.script-intro strong{background:none;color:var(--amber);font-weight:700;}
+.scenario-card{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.07);margin-bottom:16px;}
+.sc-hdr{padding:14px 20px;display:flex;align-items:center;gap:12px;}
+.sc-num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.2rem;color:#fff;}
+.sc-title{font-family:'Montserrat',sans-serif;font-weight:800;font-size:.7rem;color:#fff;}
+.sc-situation{font-size:.55rem;color:rgba(255,255,255,.75);margin-top:2px;}
+.sc-body{padding:18px 22px;}
+.dialog-row{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start;}
+.dialog-who{font-size:.45rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;min-width:52px;padding-top:5px;flex-shrink:0;}
+.dialog-who.staff{color:var(--blue);}
+.dialog-who.guest{color:var(--muted);}
+.dialog-bubble{font-size:.65rem;color:var(--dark);line-height:1.7;border-radius:8px;padding:10px 14px;flex:1;}
+.dialog-bubble.staff-bubble{background:#EFF6FF;border-left:3px solid var(--blue);}
+.dialog-bubble.guest-bubble{background:#F5F5F5;border-left:3px solid #D1D5DB;}
+
+/* ══════════════════════
+   BRAND VOICE
+══════════════════════ */
+.voice-intro{background:linear-gradient(135deg,var(--navy) 0%,#2C3E6B 100%);border-radius:12px;padding:24px 28px;margin-bottom:24px;text-align:center;}
+.voice-headline{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1rem;color:#fff;margin-bottom:8px;}
+.voice-tagline{font-size:.65rem;color:rgba(255,255,255,.7);line-height:1.7;}
+.char-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px;}
+.char-card{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.07);text-align:center;}
+.char-emoji{font-size:1.6rem;margin-bottom:8px;}
+.char-word{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.75rem;color:var(--navy);margin-bottom:6px;}
+.char-desc{font-size:.58rem;color:#666;line-height:1.6;}
+.dondont-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.do-card{background:#F0FDF4;border-radius:10px;padding:18px 20px;border-top:4px solid var(--green);}
+.dont-card{background:#FFF1F2;border-radius:10px;padding:18px 20px;border-top:4px solid var(--red);}
+.dd-label{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.6rem;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;}
+.do-card .dd-label{color:var(--green);}
+.dont-card .dd-label{color:var(--red);}
+.dd-item{font-size:.62rem;color:var(--dark);line-height:1.6;padding:6px 0;border-bottom:1px dashed #E5E7EB;}
+.dd-item:last-child{border-bottom:none;padding-bottom:0;}
+.do-card .dd-item::before{content:"✓  ";color:var(--green);font-weight:700;}
+.dont-card .dd-item::before{content:"✕  ";color:var(--red);font-weight:700;}
+.tone-example{background:var(--card);border-radius:10px;padding:18px 22px;box-shadow:0 2px 8px rgba(0,0,0,.07);margin-top:16px;}
+.te-label{font-family:'Montserrat',sans-serif;font-weight:800;font-size:.52rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+.te-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.te-box{border-radius:8px;padding:12px 14px;}
+.te-bad{background:#FFF1F2;border-left:3px solid var(--red);}
+.te-good{background:#F0FDF4;border-left:3px solid var(--green);}
+.te-tag{font-size:.45rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;}
+.te-bad .te-tag{color:var(--red);}
+.te-good .te-tag{color:var(--green);}
+.te-text{font-size:.62rem;color:var(--dark);line-height:1.6;}
+
+/* ══════════════════════
+   PR QUESTIONS
+══════════════════════ */
+.pr-intro{background:#F0FDF4;border-left:4px solid var(--teal);border-radius:8px;padding:16px 20px;margin-bottom:20px;}
+.pr-intro p{font-size:.65rem;color:var(--dark);line-height:1.7;}
+.pr-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.pr-card{background:var(--card);border-radius:10px;padding:18px 20px;box-shadow:0 2px 8px rgba(0,0,0,.07);border-top:4px solid;}
+.pr-num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.4rem;color:#E5E7EB;line-height:1;margin-bottom:4px;}
+.pr-q{font-family:'Montserrat',sans-serif;font-weight:800;font-size:.65rem;color:var(--dark);margin-bottom:8px;}
+.pr-context{font-size:.58rem;color:#666;line-height:1.6;}
+.pr-blank{height:24px;border-bottom:1px dashed #D1D5DB;margin-top:12px;}
+
+/* ══════════════════════
+   OWNED MEDIA + PLAYLIST
+══════════════════════ */
+.owned-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.owned-card{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.07);}
+.owned-hdr{padding:14px 18px;}
+.owned-title{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.7rem;color:#fff;}
+.owned-sub{font-size:.52rem;color:rgba(255,255,255,.7);margin-top:3px;}
+.owned-body{padding:16px 18px;}
+.owned-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;}
+.owned-icon{font-size:.9rem;flex-shrink:0;}
+.owned-text{font-size:.62rem;color:#444;line-height:1.6;}
+.playlist-card{background:#1A1A1A;border-radius:10px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.2);}
+.playlist-hdr{background:#111;padding:14px 18px;display:flex;align-items:center;gap:10px;}
+.playlist-title{font-family:'Montserrat',sans-serif;font-weight:900;font-size:.65rem;color:#fff;}
+.playlist-sub{font-size:.48rem;color:rgba(255,255,255,.5);margin-top:2px;}
+.track-list{padding:14px 18px;}
+.track-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06);}
+.track-row:last-child{border-bottom:none;}
+.track-num{font-family:'Montserrat',sans-serif;font-weight:700;font-size:.55rem;color:rgba(255,255,255,.3);min-width:18px;}
+.track-info{flex:1;}
+.track-name{font-size:.6rem;color:#fff;font-weight:500;}
+.track-artist{font-size:.5rem;color:rgba(255,255,255,.45);margin-top:2px;}
+.track-vibe{font-size:.45rem;color:var(--amber);font-weight:600;letter-spacing:1px;text-transform:uppercase;}
+.track-dur{font-size:.5rem;color:rgba(255,255,255,.35);}
+
+/* ── FOOTER ── */
+.foot{text-align:center;margin-top:48px;font-size:.55rem;color:#aaa;font-style:italic;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1000px){
+  .overview-grid{grid-template-columns:repeat(3,1fr);}
+  .overview-sections{grid-template-columns:repeat(3,1fr);}
+  .dc-layout{grid-template-columns:1fr;}
+  .dc-layout-3{grid-template-columns:1fr 1fr;}
+  .act-specs{grid-template-columns:repeat(2,1fr);}
+  .char-grid{grid-template-columns:repeat(2,1fr);}
+  .pr-grid{grid-template-columns:1fr;}
+  .owned-grid{grid-template-columns:1fr;}
+  .gantt-cols,.gantt-row{grid-template-columns:180px repeat(9,1fr);}
+}
+@media(max-width:700px){
+  html{font-size:18px;}
+  .overview-grid{grid-template-columns:repeat(2,1fr);}
+  .overview-sections{grid-template-columns:repeat(2,1fr);}
+  .dondont-grid{grid-template-columns:1fr;}
+  .te-row{grid-template-columns:1fr;}
+  .hdr-inner h1{font-size:1.8rem;}
+  .dc-layout-3{grid-template-columns:1fr;}
+  .gantt-wrap{overflow-x:auto;}
+  .gantt-cols,.gantt-row{min-width:800px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="hdr">
+  <div class="sh c1"></div><div class="sh c2"></div><div class="sh c3"></div>
+  <div class="sh c4"></div><div class="sh c5"></div>
+  <div class="t1"></div><div class="t2"></div><div class="sq"></div><div class="rc"></div>
+  <div class="hdr-inner">
+    <div class="eyebrow">Phase 2 · Marketing Plan · May 2026</div>
+    <h1><span>ECLIPSE</span></h1>
+    <div class="hdr-feat">feat. 12 Plato Brewing — King Power Rang Nam</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════════
+     OVERVIEW
+══════════════════════════════════ -->
+<div class="sec-header-row">
+  <div class="sec-hdr">Overview</div>
+  <span class="sec-badge">7 Sections</span>
+</div>
+
+<!-- Asset Overview -->
+<div style="font-family:'Montserrat',sans-serif;font-size:.52rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;">A — Brand Touchpoints &amp; Assets</div>
+<div class="overview-grid">
+  <div class="ov-mini" style="border-top-color:var(--blue);">
+    <div class="ov-mini-num" style="color:var(--blue);">01</div>
+    <div class="ov-mini-title">Beer Tap Wrap</div>
+    <div class="ov-mini-status"><span class="status-badge wip">⏳ พุธ 7 พ.ค.</span></div>
+  </div>
+  <div class="ov-mini" style="border-top-color:var(--teal);">
+    <div class="ov-mini-num" style="color:var(--teal);">02</div>
+    <div class="ov-mini-title">Standee</div>
+    <div class="ov-mini-status"><span class="status-badge tbc">TBC</span></div>
+  </div>
+  <div class="ov-mini" style="border-top-color:var(--amber);">
+    <div class="ov-mini-num" style="color:var(--amber);">03</div>
+    <div class="ov-mini-title">Beer Board / Poster</div>
+    <div class="ov-mini-status"><span class="status-badge wip">⏳ ศุกร์ 9 พ.ค.</span></div>
+  </div>
+  <div class="ov-mini" style="border-top-color:var(--red);">
+    <div class="ov-mini-num" style="color:var(--red);">04</div>
+    <div class="ov-mini-title">Tent Card</div>
+    <div class="ov-mini-status"><span class="status-badge ready">✓ พร้อมใช้</span></div>
+  </div>
+  <div class="ov-mini" style="border-top-color:var(--purple);">
+    <div class="ov-mini-num" style="color:var(--purple);">05</div>
+    <div class="ov-mini-title">Beer Kiosk</div>
+    <div class="ov-mini-status"><span class="status-badge ready">✓ พร้อมใช้</span></div>
+  </div>
+  <div class="ov-mini" style="border-top-color:var(--teal);">
+    <div class="ov-mini-num" style="color:var(--teal);">06</div>
+    <div class="ov-mini-title">Branded Glass</div>
+    <div class="ov-mini-status"><span class="status-badge wip">⏳ ศุกร์ 9 พ.ค.</span></div>
+  </div>
+</div>
+
+<!-- Sections B–G Overview -->
+<div style="font-family:'Montserrat',sans-serif;font-size:.52rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin:18px 0 10px;">B–G — Activations, Timeline, Script, Voice, PR, Media</div>
+<div class="overview-sections">
+  <div class="ov-section-pill">
+    <div class="ov-section-letter">B</div>
+    <div class="ov-section-name">Activations &amp; Events<br><span style="color:var(--amber);">Special Set · Pop-up · Wednesday Promo</span></div>
+  </div>
+  <div class="ov-section-pill">
+    <div class="ov-section-letter">C</div>
+    <div class="ov-section-name">Timeline<br><span style="color:var(--amber);">Gantt Chart · May 6–19</span></div>
+  </div>
+  <div class="ov-section-pill">
+    <div class="ov-section-letter">D</div>
+    <div class="ov-section-name">Sales Script<br><span style="color:var(--amber);">ภาษาไทย · 3 Scenarios</span></div>
+  </div>
+  <div class="ov-section-pill">
+    <div class="ov-section-letter">E</div>
+    <div class="ov-section-name">Brand Voice<br><span style="color:var(--amber);">Character · Do / Don't</span></div>
+  </div>
+  <div class="ov-section-pill">
+    <div class="ov-section-letter">F</div>
+    <div class="ov-section-name">PR Questions<br><span style="color:var(--amber);">8 Topics for KP MKT</span></div>
+  </div>
+  <div class="ov-section-pill">
+    <div class="ov-section-letter">G</div>
+    <div class="ov-section-name">Owned Media<br><span style="color:var(--amber);">Announce · Playlist</span></div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     A — BRAND TOUCHPOINTS
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">A — Brand Touchpoints &amp; Assets</div>
+  <span class="sec-badge">6 Items</span>
+</div>
+
+<!-- 01 Beer Tap -->
+<div class="detail-card">
+  <div class="dc-header" style="background:var(--blue);">
+    <div class="dc-num">01</div>
+    <div class="dc-header-text">
+      <div class="dc-title">Beer Tap — Wrapped Dispenser</div>
+      <div class="dc-sub">Beer Tap Unit · 12 Plato Brewery House · Full Wrap Identity</div>
+    </div>
+    <span class="status-badge wip">⏳ เสร็จ พุธ 7 พ.ค.</span>
+  </div>
+  <div class="dc-body">
+    <!-- HERO IMAGE -->
+    <div style="border-radius:12px;overflow:hidden;margin-bottom:18px;position:relative;background:#0A0A0A;box-shadow:0 8px 32px rgba(0,0,0,.3);">
+      <img src="Image/BeerDispensen_Warp.png" alt="Beer Dispenser Wrap Render — Hero" style="width:100%;height:auto;display:block;max-height:520px;object-fit:cover;object-position:center;">
+      <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.75));padding:20px 24px;">
+        <div style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:.75rem;color:var(--amber);letter-spacing:3px;text-transform:uppercase;">HERO ASSET</div>
+        <div style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:1rem;color:#fff;margin-top:4px;">Night Render — Full Wrap Dispenser</div>
+        <div style="font-size:.55rem;color:rgba(255,255,255,.7);margin-top:3px;">12 Plato Brewery House · Eclipse @ King Power Rang Nam</div>
+      </div>
+    </div>
+    <!-- Supporting Images -->
+    <div class="dc-layout" style="grid-template-columns:1fr 1fr;margin-bottom:14px;">
+      <div>
+        <div class="img-box">
+          <img src="Image/Beerdispense_Dimension.png" alt="Beer Dispenser Dimension">
+          <div class="img-caption">3-View Dimension Drawing</div>
+        </div>
+      </div>
+      <div>
+        <div class="img-box">
+          <img src="Image/Frame 1.png" alt="Beer Tap Unit Front">
+          <div class="img-caption">Beer Tap Unit — Front / Side View</div>
+        </div>
+      </div>
+    </div>
+    <div class="dc-text">
+      ตัวจ่ายเบียร์ Craft หลักของ Eclipse ห่อด้วย <strong>Full Wrap 12 Plato Identity</strong> — เป็น Focal Point สายตาแรกที่ลูกค้าเห็นเมื่อเข้าพื้นที่บาร์ ดีไซน์ Wrap พร้อม Print แล้ว รอติดตั้ง
+    </div>
+    <div class="placement-box">
+      <div class="p-label">📍 Recommended Placement</div>
+      <div class="p-item">บริเวณ Bar Counter — ตำแหน่ง Center ให้เห็นจากทางเข้า</div>
+      <div class="p-item">มุมที่แสงตกกระทบได้ดี เพื่อ Photo Opportunity</div>
+    </div>
+  </div>
+</div>
+
+<!-- 02 Standee -->
+<div class="detail-card">
+  <div class="dc-header" style="background:var(--teal);">
+    <div class="dc-num">02</div>
+    <div class="dc-header-text">
+      <div class="dc-title">Standee — Brand Presence Points</div>
+      <div class="dc-sub">แนวตั้ง · วางจุดสำคัญใน Eclipse</div>
+    </div>
+    <span class="status-badge tbc">TBC</span>
+  </div>
+  <div class="dc-body">
+    <div class="dc-layout">
+      <div>
+        <div class="img-box">
+          <img src="Image/IMG_0905.jpg" alt="Standee Placement Location">
+          <div class="img-caption">จุดวาง Standee — ทางเข้า Eclipse</div>
+        </div>
+      </div>
+      <div>
+        <div class="dc-text">
+          Standee แนวตั้งใช้สื่อสาร Identity และ Promotion ของ 12 Plato ภายใน Eclipse สามารถวางได้หลายจุดพร้อมกัน
+        </div>
+        <div class="placement-box">
+          <div class="p-label">📍 Recommended Placement</div>
+          <div class="p-item">ทางเข้า / หน้าลิฟต์ ชั้น 3 — ดักสายตาก่อนถึงร้าน</div>
+          <div class="p-item">ข้างโต๊ะ Host / Reception — เห็นทุก Walk-in</div>
+        </div>
+        <div class="tip-box" style="margin-top:10px;">
+          <div class="tip-lbl">📌 TBC</div>
+          <div class="tip-text">ยืนยันจุดวางที่แน่นอนและจำนวน Standee หลังดูพื้นที่จริง</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 03 Beer Board -->
+<div class="detail-card">
+  <div class="dc-header" style="background:var(--amber);">
+    <div class="dc-num">03</div>
+    <div class="dc-header-text">
+      <div class="dc-title">Beer Board — Poster ขนาดใหญ่ (Phase 1)</div>
+      <div class="dc-sub">Phase 1: A1 Poster / ตู้ไฟ → Phase 2: Illuminated Sign Board</div>
+    </div>
+    <span class="status-badge wip">⏳ ศุกร์ 9 พ.ค.</span>
+  </div>
+  <div class="dc-body">
+    <div class="dc-layout">
+      <div>
+        <div class="img-box">
+          <img src="Image/A1Poster.png" alt="A1 Poster">
+          <div class="img-caption">A1 Poster — Phase 1 (ก่อนติดตั้ง Illuminated Sign)</div>
+        </div>
+      </div>
+      <div>
+        <div class="dc-text">
+          Phase แรกของ Beer Board จะใช้ <strong>Poster ขนาดใหญ่ (A1)</strong> หรือ ตู้ไฟ เพื่อแสดง Beer Menu และ Brand Visual ก่อน — รอ Illuminated Sign Board พร้อมใช้ในภายหลัง
+        </div>
+        <div class="tip-box">
+          <div class="tip-lbl">📌 Phase Plan</div>
+          <div class="tip-text"><strong>Phase 1:</strong> A1 Poster / ตู้ไฟ — ติดตั้งก่อนศุกร์ 9 พ.ค.<br><strong>Phase 2:</strong> Illuminated Menu Sign Board — TBC</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 04 Tent Card -->
+<div class="detail-card">
+  <div class="dc-header" style="background:var(--red);">
+    <div class="dc-num">04</div>
+    <div class="dc-header-text">
+      <div class="dc-title">Tent Card — Table Menu Insert</div>
+      <div class="dc-sub">วางบนโต๊ะ / แทรกในเมนูหลัก KP</div>
+    </div>
+    <span class="status-badge ready">✓ พร้อมใช้งาน</span>
+  </div>
+  <div class="dc-body">
+    <div class="dc-text">
+      Tent Card วางบนโต๊ะหรือแทรกในเมนูหลักของ KP แนะนำ Beer Style และ Special Set — ลูกค้าเห็นทุกครั้งที่นั่ง ทำหน้าที่แทน Staff ได้บางส่วน
+    </div>
+    <div class="placement-box">
+      <div class="p-label">📍 Placement</div>
+      <div class="p-item">บนโต๊ะทุกโต๊ะใน Eclipse</div>
+      <div class="p-item">แทรกในเมนูหลักของ KP — หน้า F&amp;B</div>
+      <div class="p-item">บริเวณ Cashier / Counter</div>
+    </div>
+  </div>
+</div>
+
+<!-- 05 Beer Kiosk -->
+<div class="detail-card">
+  <div class="dc-header" style="background:var(--purple);">
+    <div class="dc-num">05</div>
+    <div class="dc-header-text">
+      <div class="dc-title">Beer Kiosk — Portable Booth</div>
+      <div class="dc-sub">Cooler Box System · ไม่ต้องต่อท่อถาวร · เคลื่อนที่ได้</div>
+    </div>
+    <span class="status-badge ready">✓ พร้อมใช้</span>
+  </div>
+  <div class="dc-body">
+    <div class="dc-layout">
+      <div>
+        <div class="img-box">
+          <img src="Image/Diagram_ตู้กดเบียร์-01.png" alt="Beer Kiosk Diagram Front">
+          <div class="img-caption">Diagram — Front &amp; Side View พร้อม Scale</div>
+        </div>
+      </div>
+      <div>
+        <div class="img-box">
+          <img src="Image/Diagram_ตู้กดเบียร์-02.png" alt="Beer Kiosk Real Photos">
+          <div class="img-caption">Beer Kiosk — ของจริง ทั้ง 3 มุม</div>
+        </div>
+      </div>
+    </div>
+    <div class="dc-text" style="margin-top:14px;">
+      Kiosk เคลื่อนที่ได้ ใช้ระบบ <strong>Cooler Box + Tap</strong> จ่ายเบียร์ได้โดยไม่ต้องต่อท่อถาวร มีป้าย 12 Plato ด้านบนพร้อม Illuminated Board แสดงชื่อ Beer
+    </div>
+    <div class="placement-box">
+      <div class="p-label">📍 Deployment</div>
+      <div class="p-item">Street Food Pop-up — ลานเรารักพระเจ้าอยู่หัว (11–19 พ.ค.)</div>
+      <div class="p-item">KP Events ในอนาคต / Airport Activation</div>
+    </div>
+  </div>
+</div>
+
+<!-- 06 Glass -->
+<div class="detail-card">
+  <div class="dc-header" style="background:var(--teal);">
+    <div class="dc-num">06</div>
+    <div class="dc-header-text">
+      <div class="dc-title">Branded Glass — 330ml / 475ml &amp; แก้วพลาสติก 330ml</div>
+      <div class="dc-sub">สติ๊กเกอร์ก่อน → Screen Print ทีหลัง</div>
+    </div>
+    <span class="status-badge wip">⏳ ศุกร์ 9 พ.ค. (ถ้าทัน)</span>
+  </div>
+  <div class="dc-body">
+    <div class="dc-layout-3">
+      <div>
+        <div class="img-box">
+          <img src="Image/Preview_12 Plato_Screen on Glass_475ml_Full Color-01.jpg" alt="Glass 475ml Design 1">
+          <div class="img-caption">475ml — Full Color Design 01</div>
+        </div>
+      </div>
+      <div>
+        <div class="img-box">
+          <img src="Image/Preview_12 Plato_Screen on Glass_475ml_Full Color-02.jpg" alt="Glass 475ml Design 2">
+          <div class="img-caption">475ml — Full Color Design 02 (Spec)</div>
+        </div>
+      </div>
+      <div>
+        <div class="img-box">
+          <img src="Image/Sticker-Plastic-Mockup.png" alt="Plastic Cup 330ml">
+          <div class="img-caption">แก้วพลาสติก 330ml — สติ๊กเกอร์</div>
+        </div>
+      </div>
+    </div>
+    <div class="dc-text" style="margin-top:14px;">
+      มี 3 รูปแบบ: แก้ว Belgian Tulip <strong>475ml</strong>, แก้ว <strong>330ml</strong> และ <strong>แก้วพลาสติก 330ml</strong> สำหรับ Event / Pop-up ระยะนี้ใช้สติ๊กเกอร์ก่อน สั่งโรงพิมพ์พรุ่งนี้ (6 พ.ค.) — ระหว่างรอ Screen Print จริง
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     B — ACTIVATIONS & EVENTS
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">B — Activations &amp; Events</div>
+  <span class="sec-badge">3 Activations</span>
+</div>
+
+<!-- B7: Beer + Snack Set -->
+<div class="act-card">
+  <div class="act-hdr" style="background:var(--navy);">
+    <div class="act-icon">🍺</div>
+    <div>
+      <div class="act-title">07 — Beer + Snack Special Set</div>
+      <div class="act-sub">In-store · Eclipse @ King Power Rang Nam</div>
+    </div>
+  </div>
+  <div class="act-body">
+    <div class="dc-layout">
+      <div>
+        <div class="img-box">
+          <img src="Image/Exam_Food.png" alt="Special Set Example">
+          <div class="img-caption">Reference — Special Set Visual</div>
+        </div>
+      </div>
+      <div>
+        <div class="act-detail">
+          Concept: <strong>"Pick Your °Plato, Pick Your Moment"</strong> — ขาย Set คู่ เบียร์ 1 แก้ว + Snack/Finger Food 1 จาน เหมาะกินคนเดียว เป็น Starter หรือ After-work Quick Bite เมนูอาหารมาจาก <strong>12 Plato</strong> นำมาขายเพิ่มที่ Eclipse ควบคู่กับเมนูหลักของ KP
+        </div>
+        <div class="set-visual">
+          <div class="set-price">฿ TBD<span>Special Set Price</span></div>
+          <div>
+            <div class="set-item-row"><div class="set-dot"></div><div class="set-item-text">🍺 12 Plato Craft Beer — 1 แก้ว (เลือก Style ได้)</div></div>
+            <div class="set-item-row"><div class="set-dot"></div><div class="set-item-text">🍟 Snack / Finger Food — 1 จาน (จากเมนู 12 Plato)</div></div>
+            <div class="set-tagline">PICK YOUR °PLATO, PICK YOUR MOMENT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="act-specs" style="margin-top:14px;">
+      <div class="spec-box"><div class="spec-val">Solo</div><div class="spec-lbl">Portion Size</div></div>
+      <div class="spec-box"><div class="spec-val">4 Styles</div><div class="spec-lbl">Beer Options</div></div>
+      <div class="spec-box"><div class="spec-val">In-store</div><div class="spec-lbl">Location</div></div>
+      <div class="spec-box"><div class="spec-val">TBD</div><div class="spec-lbl">Price Point</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- B8: Street Food Pop-up -->
+<div class="act-card">
+  <div class="act-hdr" style="background:#16A34A;">
+    <div class="act-icon">🎪</div>
+    <div>
+      <div class="act-title">08 — Street Food Pop-up</div>
+      <div class="act-sub">ลานเรารักพระเจ้าอยู่หัว · ถนนรางน้ำ · 11–19 พฤษภาคม 2569</div>
+    </div>
+  </div>
+  <div class="act-body">
+    <div class="act-detail">
+      12 Plato เปิด <strong>Beer Booth</strong> ในงาน Pop-up Market สไตล์ Street Food ใช้ <strong>Beer Kiosk แบบ Portable</strong> ขายเบียร์ Craft ในงาน 9 วัน เป็นโอกาสทำ Brand Awareness ในย่านรางน้ำ–ราชเทวี
+    </div>
+    <div class="act-specs">
+      <div class="spec-box"><div class="spec-val">9 วัน</div><div class="spec-lbl">11–19 พ.ค. 2569</div></div>
+      <div class="spec-box"><div class="spec-val">Kiosk</div><div class="spec-lbl">Equipment</div></div>
+      <div class="spec-box"><div class="spec-val">ลานเรารักฯ</div><div class="spec-lbl">ถนนรางน้ำ</div></div>
+      <div class="spec-box"><div class="spec-val">12P</div><div class="spec-lbl">12 Plato Booth</div></div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-lbl">💡 Opportunity</div>
+      <div class="tip-text">ลูกค้าที่เจอที่งานสามารถ Redirect มากิน Eclipse ได้โดยตรง — ควรมี Flyer หรือ QR Code ชี้ไปที่ร้าน</div>
+    </div>
+  </div>
+</div>
+
+<!-- B9: Wednesday Upsize Promo -->
+<div class="act-card">
+  <div class="act-hdr" style="background:linear-gradient(90deg, var(--amber) 0%, #D97706 100%);">
+    <div class="act-icon">⬆️</div>
+    <div>
+      <div class="act-title">09 — Wednesday Up Size Promotion</div>
+      <div class="act-sub">สำหรับพนักงาน KP · ทุกวันพุธ · 18.00–22.00 น. · 15–30 พ.ค. 2569</div>
+    </div>
+  </div>
+  <div class="act-body">
+    <div class="promo-box">
+      <div class="promo-icon">🍺</div>
+      <div>
+        <div class="promo-title">UP SIZE ฟรี ทุกวันพุธ</div>
+        <div class="promo-detail">
+          สำหรับ <strong>พนักงาน KP</strong> เท่านั้น — สั่งเบียร์ แถม Up Size ให้เลย<br>
+          ทุกวันพุธ <strong>18.00–22.00 น.</strong> ตั้งแต่ <strong>15–30 พฤษภาคม 2569</strong><br>
+          ดึงพนักงาน KP มา Try ก่อน → Word of Mouth ภายในอาคาร
+        </div>
+      </div>
+    </div>
+    <div class="act-specs" style="margin-top:14px;">
+      <div class="spec-box"><div class="spec-val">ทุกพุธ</div><div class="spec-lbl">วันที่จัด</div></div>
+      <div class="spec-box"><div class="spec-val">18–22</div><div class="spec-lbl">เวลา (น.)</div></div>
+      <div class="spec-box"><div class="spec-val">KP Staff</div><div class="spec-lbl">กลุ่มเป้าหมาย</div></div>
+      <div class="spec-box"><div class="spec-val">15–30 พ.ค.</div><div class="spec-lbl">ช่วงเวลา</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     C — GANTT TIMELINE
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">C — Timeline</div>
+  <span class="sec-badge">Gantt Chart · 6–19 May 2026</span>
+</div>
+
+<div class="gantt-wrap">
+  <div class="gantt-header">
+    <div class="gantt-title">Production &amp; Activation Schedule</div>
+    <div class="gantt-range">6 พ.ค. → 19 พ.ค. 2569</div>
+  </div>
+
+  <!-- Column Labels -->
+  <div class="gantt-cols" style="background:#F8F9FA;">
+    <div class="gantt-col-label">Item</div>
+    <div class="gantt-col-label">6 พ.</div>
+    <div class="gantt-col-label">7 พ.</div>
+    <div class="gantt-col-label">8 พ.</div>
+    <div class="gantt-col-label">9 พ.</div>
+    <div class="gantt-col-label">10 พ.</div>
+    <div class="gantt-col-label">11 พ.</div>
+    <div class="gantt-col-label">12 พ.</div>
+    <div class="gantt-col-label">15 พ.</div>
+    <div class="gantt-col-label">19 พ.</div>
+  </div>
+
+  <!-- Row: Glass Sticker -->
+  <div class="gantt-row">
+    <div class="gantt-item">
+      <div class="gantt-item-num">06</div>
+      <div class="gantt-item-name">Glass — สติ๊กเกอร์<small>สั่งโรงพิมพ์</small></div>
+    </div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--teal);">สั่ง</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--teal);opacity:.5;">รอ</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--teal);opacity:.5;">รอ</div></div>
+    <div class="gantt-cell"><div class="gantt-deadline" style="background:var(--teal);">✓</div></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+  </div>
+
+  <!-- Row: Wrap -->
+  <div class="gantt-row">
+    <div class="gantt-item">
+      <div class="gantt-item-num">01</div>
+      <div class="gantt-item-name">Beer Tap Wrap<small>ส่งไฟล์ → ติดตั้ง</small></div>
+    </div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--blue);">ส่ง AW</div></div>
+    <div class="gantt-cell"><div class="gantt-deadline" style="background:var(--blue);">✓</div></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+  </div>
+
+  <!-- Row: Poster -->
+  <div class="gantt-row">
+    <div class="gantt-item">
+      <div class="gantt-item-num">03</div>
+      <div class="gantt-item-name">Poster / Beer Board<small>ออกแบบ → Print</small></div>
+    </div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--amber);color:var(--dark);">ออกแบบ</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--amber);opacity:.6;color:var(--dark);">ส่งพิมพ์</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--amber);opacity:.4;color:var(--dark);">รอ</div></div>
+    <div class="gantt-cell"><div class="gantt-deadline" style="background:var(--amber);">✓</div></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+  </div>
+
+  <!-- Row: Standee -->
+  <div class="gantt-row">
+    <div class="gantt-item">
+      <div class="gantt-item-num">02</div>
+      <div class="gantt-item-name">Standee<small>ออกแบบ → ติดตั้ง</small></div>
+    </div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--teal);opacity:.7;">ออกแบบ</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--teal);opacity:.5;">ส่งพิมพ์</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--teal);opacity:.3;">รอ</div></div>
+    <div class="gantt-cell"><div class="gantt-deadline" style="background:var(--teal);">✓</div></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+  </div>
+
+  <!-- Row: Activations Planning -->
+  <div class="gantt-row parallel">
+    <div class="gantt-item">
+      <div class="gantt-item-num" style="color:var(--purple);">⬡</div>
+      <div class="gantt-item-name">ประชุม Activations &amp; Set Menu<small>ทำคู่ขนาน</small></div>
+    </div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--purple);opacity:.7;">ประชุม</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--purple);opacity:.6;">วางแผน</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--purple);opacity:.5;">Finalize</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--purple);opacity:.4;">Finalize</div></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+  </div>
+
+  <!-- Row: All done -->
+  <div class="gantt-row target">
+    <div class="gantt-item">
+      <div class="gantt-item-num" style="color:var(--blue);">★</div>
+      <div class="gantt-item-name">All Identity Items พร้อม<small>@ Eclipse KP รางน้ำ</small></div>
+    </div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"><div class="gantt-deadline" style="background:var(--blue);width:100%;border-radius:4px;padding:4px 0;font-size:.45rem;font-weight:700;color:#fff;">ALL DONE</div></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+  </div>
+
+  <!-- Row: Wednesday Promo -->
+  <div class="gantt-row parallel">
+    <div class="gantt-item">
+      <div class="gantt-item-num" style="color:var(--amber);">09</div>
+      <div class="gantt-item-name">Wednesday Up Size<small>KP Staff · 18.00–22.00 น.</small></div>
+    </div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--amber);color:var(--dark);">พุธ 15</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--amber);color:var(--dark);opacity:.7;">พุธ 22/29</div></div>
+  </div>
+
+  <!-- Row: Street Food -->
+  <div class="gantt-row event">
+    <div class="gantt-item">
+      <div class="gantt-item-num" style="color:var(--green);">08</div>
+      <div class="gantt-item-name">Street Food Pop-up<small>ลานเรารักฯ ถนนรางน้ำ</small></div>
+    </div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--green);">เริ่ม</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--green);opacity:.8;">กลาง</div></div>
+    <div class="gantt-cell"><div class="gantt-bar" style="background:var(--green);opacity:.6;">ต่อ</div></div>
+    <div class="gantt-cell"><div class="gantt-deadline" style="background:var(--green);">จบ</div></div>
+  </div>
+
+</div>
+
+<!-- Template ว่าง -->
+<div style="margin-top:16px;">
+  <div style="font-family:'Montserrat',sans-serif;font-size:.52rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;">Additional Items — กรอกเพิ่มในที่ประชุม</div>
+  <div style="background:#F8F9FA;border:2px dashed #D1D5DB;border-radius:8px;padding:20px;text-align:center;min-height:60px;margin-bottom:8px;"><span style="font-size:.55rem;color:#B0B8C4;font-style:italic;">— เพิ่ม Item ที่นี่ —</span></div>
+  <div style="background:#F8F9FA;border:2px dashed #D1D5DB;border-radius:8px;padding:20px;text-align:center;min-height:60px;"><span style="font-size:.55rem;color:#B0B8C4;font-style:italic;">— เพิ่ม Item ที่นี่ —</span></div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     D — SALES SCRIPT
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">D — Sales Script</div>
+  <span class="sec-badge">KP Staff · ภาษาไทย</span>
+</div>
+
+<div class="script-intro">
+  <p>Script นี้ออกแบบสำหรับ <strong>Staff ของเรา ที่พร้อมเปิดรับความรู้เรื่องเบียร์</strong> — ใช้ภาษาเรียบง่าย เน้นให้ลูกค้ารู้สึกสนุกกับการเลือก และเปิดประสบการณ์ใหม่ให้ลูกค้าได้สัมผัส Craft Beer จริง</p>
+</div>
+
+<!-- Scenario 1 -->
+<div class="scenario-card">
+  <div class="sc-hdr" style="background:var(--blue);">
+    <div class="sc-num">01</div>
+    <div>
+      <div class="sc-title">ลูกค้าไม่รู้จะสั่งอะไร</div>
+      <div class="sc-situation">Situation: ลูกค้ามองเมนูแล้วยังไม่ตัดสินใจ</div>
+    </div>
+  </div>
+  <div class="sc-body">
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"ขอแนะนำนะคะ/ครับ ทางร้านมีเบียร์ Craft ที่ผลิตเองจาก 12 Plato Brewery เลยค่ะ/ครับ วันนี้มีให้เลือก 4 แบบ ถามได้เลยนะคะ/ครับ ว่าชอบรสชาติแบบไหน"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who guest">Guest</div>
+      <div class="dialog-bubble guest-bubble">"ไม่รู้จะเลือกยังไงเลย ต่างกันยังไง?"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"ง่ายๆ เลยค่ะ/ครับ — ถ้าชอบเบียร์เบาๆ ดื่มง่าย แนะนำ Bangna หรือ Kyoho ค่ะ/ครับ ถ้าชอบรสเข้มหน่อย ลอง Stout V1 ได้เลย หรือถ้าอยากลองอะไรแปลกนิดนึง Tiger Mirage ก็น่าสนใจมากค่ะ/ครับ"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"หรือถ้าอยากลองชิมก่อนได้เลยค่ะ/ครับ — เรามีแก้วชิมเล็กๆ ให้ เราอยากให้ลูกค้าได้เปิดประสบการณ์ใหม่ๆ กับ Craft Beer ของเราจริงๆ ค่ะ/ครับ"</div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-lbl">💡 Staff Tip</div>
+      <div class="tip-text">แก้วชิม = แก้วเป็ก กดจาก Tap ให้ลูกค้าลองได้เลย — ใช้คำว่า "อยากให้เปิดประสบการณ์ใหม่" ไม่ใช่ "ลองก็ได้"</div>
+    </div>
+  </div>
+</div>
+
+<!-- Scenario 2 -->
+<div class="scenario-card">
+  <div class="sc-hdr" style="background:var(--teal);">
+    <div class="sc-num">02</div>
+    <div>
+      <div class="sc-title">ลูกค้าถามความแตกต่าง</div>
+      <div class="sc-situation">Situation: ลูกค้าอยากรู้ว่า 12 Plato ต่างจากเบียร์ทั่วไปอย่างไร</div>
+    </div>
+  </div>
+  <div class="sc-body">
+    <div class="dialog-row">
+      <div class="dialog-who guest">Guest</div>
+      <div class="dialog-bubble guest-bubble">"เบียร์นี้ต่างจากอันอื่นยังไงอะ?"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"12 Plato เป็น Craft Beer ที่ผลิตเองจากโรงเบียร์ของเขาเลยค่ะ/ครับ ไม่ได้ซื้อจากที่อื่น — รสชาติจะ Unique กว่าเบียร์ทั่วไป แต่ละ Style ก็มีตัวตนของมันเลยค่ะ/ครับ"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who guest">Guest</div>
+      <div class="dialog-bubble guest-bubble">"แรงไหม?"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"แล้วแต่ตัวเลยค่ะ/ครับ Bangna กับ Kyoho จะเบาหน่อย ดื่มสบาย ส่วน Stout กับ Tiger Mirage จะเข้มกว่า แต่ไม่ได้แรงจนเกินไปค่ะ/ครับ — อยากให้ลองชิมก่อนไหมคะ/ครับ เพื่อให้รู้สึกเองเลยว่าชอบแบบไหน"</div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-lbl">💡 Staff Tip</div>
+      <div class="tip-text">Key Message: "12 Plato ผลิตเอง จากโรงเบียร์จริง" — ทุกครั้งที่มีโอกาส ชวนลองชิม เพราะของดีพูดแทนตัวเองได้</div>
+    </div>
+  </div>
+</div>
+
+<!-- Scenario 3 -->
+<div class="scenario-card">
+  <div class="sc-hdr" style="background:#92400E;">
+    <div class="sc-num">03</div>
+    <div>
+      <div class="sc-title">แนะนำ Beer + Snack Set</div>
+      <div class="sc-situation">Situation: Upsell Set — เพิ่ม Revenue ต่อโต๊ะ</div>
+    </div>
+  </div>
+  <div class="sc-body">
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"ถ้าสั่งเบียร์แล้ว อยากแนะนำ Special Set ด้วยนะคะ/ครับ — เบียร์ 1 แก้ว + Snack 1 จาน ราคา Set พิเศษ กินคู่กันแล้วอร่อยมากค่ะ/ครับ เหมาะสำหรับ After-work เลย"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who guest">Guest</div>
+      <div class="dialog-bubble guest-bubble">"มีอะไรบ้าง?"</div>
+    </div>
+    <div class="dialog-row">
+      <div class="dialog-who staff">Staff</div>
+      <div class="dialog-bubble staff-bubble">"มี [ชื่อเมนู Snack] ค่ะ/ครับ กินคนเดียวพอดี ไม่หนักท้อง เป็น Starter ที่ดีมากค่ะ/ครับ — แล้วก็เป็นเมนูจาก 12 Plato เองเลย คุมรสชาติเองทั้งหมดค่ะ/ครับ"</div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-lbl">💡 Staff Tip</div>
+      <div class="tip-text">เสนอ Set หลังจากลูกค้า Confirm เบียร์แล้ว — อย่าเสนอพร้อมกันตั้งแต่แรก / ใส่ [ชื่อเมนู] จริงหลังทีม Finalize</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     E — BRAND VOICE OF TONE
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">E — Brand Voice of Tone</div>
+  <span class="sec-badge">สำหรับทีม</span>
+</div>
+
+<div class="voice-intro">
+  <div class="voice-headline">12 Plato คือใคร?</div>
+  <div class="voice-tagline">เราไม่ใช่แค่คนขายเบียร์ — เราคือ Craft Brewery ที่รู้จักตัวเอง มีตัวตน และภูมิใจในสิ่งที่ผลิต<br>เราพูดแบบเพื่อน ไม่ใช่แบบ Salesman</div>
+</div>
+
+<div class="char-grid">
+  <div class="char-card"><div class="char-emoji">🎨</div><div class="char-word">Creative</div><div class="char-desc">เราดีไซน์ทุกอย่างมีเหตุผล ตั้งแต่ Label ถึงแก้ว ถึงบรรยากาศร้าน ทุก Touchpoint บอกว่าเราใส่ใจ</div></div>
+  <div class="char-card"><div class="char-emoji">🤝</div><div class="char-word">Confident</div><div class="char-desc">เราผลิตเองจากโรงเบียร์จริง ไม่ต้องแข่งราคา ไม่ต้องขอร้อง — เราพูดด้วยความมั่นใจ</div></div>
+  <div class="char-card"><div class="char-emoji">😊</div><div class="char-word">Approachable</div><div class="char-desc">Craft Beer ฟังดูซับซ้อน แต่เราทำให้มันง่าย สนุก และเข้าถึงได้ — ลูกค้าทุกคนรู้สึกเป็นผู้เชี่ยวชาญได้</div></div>
+  <div class="char-card"><div class="char-emoji">🏙️</div><div class="char-word">Urban &amp; Local</div><div class="char-desc">เราอยู่ในย่านคนกรุงเทพ รู้จักชีวิต After-work รู้ว่าลูกค้าเหนื่อยอะไร และเราพร้อมเป็น "ที่พัก" ให้</div></div>
+  <div class="char-card"><div class="char-emoji">🍺</div><div class="char-word">Craft-Proud</div><div class="char-desc">เราไม่ขายเบียร์ทั่วไป เราขาย Story เราขาย Experience เราขายสิ่งที่คนอื่นทำไม่ได้</div></div>
+  <div class="char-card"><div class="char-emoji">🌱</div><div class="char-word">Growing</div><div class="char-desc">บางนา → Cloud11 → KP รางน้ำ → สนามบิน เราไม่หยุดอยู่กับที่</div></div>
+</div>
+
+<div class="dondont-grid">
+  <div class="do-card">
+    <div class="dd-label">✓ เราพูดแบบนี้</div>
+    <div class="dd-item">"เบียร์ตัวนี้ผลิตจากโรงของเราเอง คุมทุกขั้นตอน"</div>
+    <div class="dd-item">"แต่ละ Style มีตัวตนของมัน — ลองดูว่าชอบแบบไหน"</div>
+    <div class="dd-item">"เราอยากให้คุณได้เปิดประสบการณ์ใหม่ — ลองชิมก่อนได้เลย"</div>
+    <div class="dd-item">"เราอยู่ที่นี่แล้ว ที่ KP รางน้ำ — มาลองได้เลย"</div>
+    <div class="dd-item">"Set นี้กินแบบ Chill หลังเลิกงานได้เลย"</div>
+  </div>
+  <div class="dont-card">
+    <div class="dd-label">✕ เราไม่พูดแบบนี้</div>
+    <div class="dd-item">"เบียร์เราดีที่สุดในตลาด" (อวดเกินจริง)</div>
+    <div class="dd-item">"ลองสิ ลองสิ อร่อยแน่นอน" (กดดัน)</div>
+    <div class="dd-item">"เบียร์ทั่วไปมันด้อยกว่าเยอะ" (ดูถูกคู่แข่ง)</div>
+    <div class="dd-item">"ไม่รู้เหมือนกันครับ" (ขาดความมั่นใจ)</div>
+    <div class="dd-item">"โปรนี้จะหมดแล้ว รีบนะครับ" (สร้าง Pressure)</div>
+  </div>
+</div>
+
+<div class="tone-example">
+  <div class="te-label">ตัวอย่าง — ออนไลน์ (IG / FB Caption)</div>
+  <div class="te-row">
+    <div class="te-box te-bad">
+      <div class="te-tag">❌ ไม่ใช่ Style เรา</div>
+      <div class="te-text">"🍺🍺🍺 มาชิมเบียร์ดีๆ ที่ดีที่สุดในกรุงเทพ!! พลาดไม่ได้!! #Craft #Beer #อร่อย #ที่สุด"</div>
+    </div>
+    <div class="te-box te-good">
+      <div class="te-tag">✅ แบบ 12 Plato</div>
+      <div class="te-text">"After work ที่ไหนดี? เราอยู่ชั้น 3 King Power รางน้ำแล้ว — Craft Beer จากโรงของเราเอง จอดรถง่าย บรรยากาศดี 🍺 #EclipseKP #12Plato"</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     F — PR & OPEN QUESTIONS
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">F — Open Questions for KP MKT</div>
+  <span class="sec-badge">8 Topics</span>
+</div>
+
+<div class="pr-intro">
+  <p>หัวข้อเหล่านี้เตรียมไว้สำหรับพูดคุยกับทีม Marketing ของ KP — เพื่อสำรวจว่า KP สามารถช่วยสนับสนุน Eclipse feat. 12 Plato ได้อีกในแง่มุมไหนบ้าง</p>
+</div>
+
+<div class="pr-grid">
+  <div class="pr-card" style="border-top-color:var(--blue);">
+    <div class="pr-num">01</div>
+    <div class="pr-q">KP Social Media — ร่วมสื่อสารได้ไหม?</div>
+    <div class="pr-context">KP IG / FB / LINE OA สามารถ Post หรือ Story เกี่ยวกับ Eclipse feat. 12 Plato ร่วมกันได้บ้างไหม รูปแบบ Co-post หรือ Mention เป็นอย่างไร</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--teal);">
+    <div class="pr-num">02</div>
+    <div class="pr-q">KP Member App — มีช่องทาง Notify Member ไหม?</div>
+    <div class="pr-context">ถ้า Eclipse มี Exclusive Offer หรือ Special Event — KP Member App สามารถส่ง Push Notification หรือ In-app Banner ให้ Member ในย่านรางน้ำได้ไหม?</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--amber);">
+    <div class="pr-num">03</div>
+    <div class="pr-q">CARAT REWARDS — 12 Plato เข้าร่วมได้ไหม?</div>
+    <div class="pr-context">อยากสำรวจว่า 12 Plato จะเข้าเป็น Partner ใน Powerpass CARAT REWARDS ได้ในหมวดไหน เช่น Merchandise, Experience หรือ Non-alcohol F&amp;B Offer</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--red);">
+    <div class="pr-num">04</div>
+    <div class="pr-q">KP Events Calendar — มีงานใน Q2–Q3 ที่น่าร่วมด้วย?</div>
+    <div class="pr-context">ใน Q2–Q3 2026 KP มีงาน Event หรือ Campaign ภายในที่ 12 Plato สามารถ Join หรือเป็น F&amp;B Partner ร่วมได้บ้างไหม?</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--purple);">
+    <div class="pr-num">05</div>
+    <div class="pr-q">พื้นที่ Display เพิ่มเติมในอาคาร KP รางน้ำ?</div>
+    <div class="pr-context">นอกจากชั้น 3 (Eclipse) มีพื้นที่ Display หรือ Digital Screen บริเวณอื่นในอาคารที่ 12 Plato ขอใช้สื่อสาร Brand ได้บ้างไหม?</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--blue);">
+    <div class="pr-num">06</div>
+    <div class="pr-q">Staff Knowledge — KP อยากให้ 12 Plato ช่วย Brief ไหม?</div>
+    <div class="pr-context">ทาง 12 Plato ยินดีจัด Beer Brief Session ให้ Staff KP — อยากทราบว่า KP สนใจและ Schedule ได้เมื่อไหร่</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--teal);">
+    <div class="pr-num">07</div>
+    <div class="pr-q">Merchandise / Take-home — มีโอกาสขายเพิ่มไหม?</div>
+    <div class="pr-context">มีความเป็นไปได้ไหมที่ Eclipse จะวางขาย Bottled Beer หรือ 12 Plato Merchandise ให้ลูกค้าซื้อกลับบ้านได้? Flow การขายจะเป็นอย่างไร</div>
+    <div class="pr-blank"></div>
+  </div>
+  <div class="pr-card" style="border-top-color:var(--amber);">
+    <div class="pr-num">08</div>
+    <div class="pr-q">Future Expansion — สนามบินเป็น Next Step ได้ไหม?</div>
+    <div class="pr-context">ถ้า Eclipse ที่รางน้ำทำได้ดี — อยากเปิดบทสนทนาเรื่อง KP Airport Branch ว่า KP มี Roadmap หรือเงื่อนไขอะไรที่ควรรู้ไว้ก่อนเพื่อเตรียมพร้อม</div>
+    <div class="pr-blank"></div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     G — OWNED MEDIA + PLAYLIST
+══════════════════════════════════ -->
+<div class="divider"></div>
+<div class="sec-header-row">
+  <div class="sec-hdr">G — 12 Plato Owned Media &amp; Playlist</div>
+  <span class="sec-badge">Announce + Atmosphere</span>
+</div>
+
+<div class="owned-grid">
+  <div class="owned-card">
+    <div class="owned-hdr" style="background:var(--navy);">
+      <div class="owned-title">📢 Owned Media — ประกาศ Eclipse เปิดแล้ว</div>
+      <div class="owned-sub">ช่องทางที่ 12 Plato สามารถประกาศได้เลย</div>
+    </div>
+    <div class="owned-body">
+      <div class="owned-item">
+        <div class="owned-icon">📸</div>
+        <div class="owned-text"><strong>Instagram / Facebook:</strong> "ตอนนี้ Craft Beer ของเราอยู่ที่ King Power รางน้ำแล้ว" — พร้อม Photo ร้าน + Beer Tap Wrapped + บรรยากาศ Eclipse</div>
+      </div>
+      <div class="owned-item">
+        <div class="owned-icon">🎵</div>
+        <div class="owned-text"><strong>TikTok:</strong> Reel "Behind the Scenes" — วันแรกที่ Wrap Dispenser / ตั้ง Beer Board / เปิดร้านวันแรก</div>
+      </div>
+      <div class="owned-item">
+        <div class="owned-icon">🏪</div>
+        <div class="owned-text"><strong>In-store (บางนา + Cloud11):</strong> ป้าย / Tent Card บอก Regular Customer ว่า "มาเจอเราได้ที่ KP รางน้ำด้วยแล้ว"</div>
+      </div>
+      <div class="owned-item">
+        <div class="owned-icon">💬</div>
+        <div class="owned-text"><strong>Key Message:</strong> "Craft Beer จากโรงของเราเอง — ตอนนี้อยู่ที่ King Power รางน้ำ ชั้น 3 แล้ว"</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="playlist-card">
+    <div class="playlist-hdr">
+      <div style="font-size:1rem;">🎧</div>
+      <div>
+        <div class="playlist-title">Eclipse Playlist — Chill Out</div>
+        <div class="playlist-sub">Lo-fi Jazz · After-work Vibe</div>
+      </div>
+    </div>
+    <div class="track-list">
+      <div class="track-row"><div class="track-num">1</div><div class="track-info"><div class="track-name">Autumn in Seattle</div><div class="track-artist">Idealism</div></div><div class="track-vibe">chill</div><div class="track-dur">3:12</div></div>
+      <div class="track-row"><div class="track-num">2</div><div class="track-info"><div class="track-name">Coffee Shop Vibes</div><div class="track-artist">Jinsang</div></div><div class="track-vibe">lofi jazz</div><div class="track-dur">2:58</div></div>
+      <div class="track-row"><div class="track-num">3</div><div class="track-info"><div class="track-name">Snowman</div><div class="track-artist">Øneheart × reidenshi</div></div><div class="track-vibe">atmospheric</div><div class="track-dur">3:44</div></div>
+      <div class="track-row"><div class="track-num">4</div><div class="track-info"><div class="track-name">Beneath the Moonlight</div><div class="track-artist">Philanthrope</div></div><div class="track-vibe">jazz lofi</div><div class="track-dur">3:28</div></div>
+      <div class="track-row"><div class="track-num">5</div><div class="track-info"><div class="track-name">Saudade</div><div class="track-artist">Khai Dreams</div></div><div class="track-vibe">mellow</div><div class="track-dur">3:05</div></div>
+      <div class="track-row"><div class="track-num">6</div><div class="track-info"><div class="track-name">Blue Bossa (Lo-fi Edit)</div><div class="track-artist">Study Music Project</div></div><div class="track-vibe">jazz classic</div><div class="track-dur">4:10</div></div>
+      <div class="track-row"><div class="track-num">7</div><div class="track-info"><div class="track-name">Evening Sun</div><div class="track-artist">Idealism × Sleepy Fish</div></div><div class="track-vibe">warm</div><div class="track-dur">3:33</div></div>
+      <div class="track-row"><div class="track-num">8</div><div class="track-info"><div class="track-name">Late Night Drive</div><div class="track-artist">Chillhop Music</div></div><div class="track-vibe">urban chill</div><div class="track-dur">3:51</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="foot" style="margin-top:48px;">
+  Eclipse feat. 12 Plato Brewing · King Power Rang Nam · Phase 2 Marketing Plan · May 2026
+</div>
+
+</div><!-- /wrap -->
+</body>
+</html>
